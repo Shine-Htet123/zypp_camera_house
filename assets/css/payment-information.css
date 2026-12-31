@@ -1,0 +1,185 @@
+.payment-info-page {
+    width: min(100%, 1120px);
+    margin: 0 auto;
+    padding: 48px 24px 110px;
+}
+
+.payment-info-header {
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.payment-info-header h1,
+.payment-info-header h2 {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.4vw + 0.8rem, 2rem);
+    line-height: 1.2;
+    font-weight: 800;
+    color: #111111;
+}
+
+.payment-info-header p {
+    margin: 12px auto 0;
+    max-width: 720px;
+    font-size: clamp(0.95rem, 0.35vw + 0.9rem, 1rem);
+    line-height: 1.55;
+    color: #3a332d;
+}
+
+.payment-info-card {
+    padding: 20px 26px 34px;
+    border-radius: 8px;
+    background: var(--bg-card);
+    box-shadow: var(--box-shadow-light);
+}
+
+.payment-option + .payment-option {
+    margin-top: 26px;
+}
+
+.payment-option h2 {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #4d4d4d;
+    font-size: clamp(1rem, 0.4vw + 0.95rem, 1.1rem);
+    font-weight: 800;
+    color: #111111;
+}
+
+.payment-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 30px;
+    padding: 28px 24px 16px;
+    align-items: center;
+}
+
+.payment-logo-badge {
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 16px;
+}
+
+.payment-logo-badge img {
+    max-width: 100%;
+    max-height: 84px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.payment-logo-fallback {
+    display: none;
+    font-size: clamp(0.9rem, 0.4vw + 0.82rem, 1rem);
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.payment-option-notes {
+    margin: 22px 0 14px;
+    padding: 0 0 0 44px;
+}
+
+.payment-option-notes li {
+    margin: 0 0 8px;
+    font-size: clamp(0.92rem, 0.35vw + 0.85rem, 1rem);
+    line-height: 1.45;
+    color: #111111;
+}
+
+.payment-method-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.payment-method-info-card {
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: #fff;
+    border: 1px solid #ece4db;
+    box-shadow: 0 10px 28px rgba(36, 23, 10, 0.06);
+}
+
+.payment-method-info-card h3 {
+    margin: 0 0 10px;
+    font-size: 1rem;
+    color: #111111;
+}
+
+.payment-method-info-card p {
+    margin: 0 0 8px;
+    line-height: 1.45;
+    color: #222222;
+}
+
+.payment-method-info-card ul {
+    margin: 10px 0 0;
+    padding-left: 18px;
+}
+
+.payment-method-info-card li {
+    margin-bottom: 6px;
+    line-height: 1.45;
+}
+
+@media (max-width: 900px) {
+    .payment-info-page {
+        padding-top: 34px;
+        padding-bottom: 88px;
+    }
+
+    .payment-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-inline: 8px;
+    }
+}
+
+@media (max-width: 640px) {
+    .payment-info-page {
+        padding-inline: 16px;
+    }
+
+    .payment-info-card {
+        padding: 18px 16px 26px;
+    }
+
+    .payment-logo-grid {
+        gap: 12px 18px;
+        padding: 24px 0 12px;
+    }
+
+    .payment-method-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-logo-badge {
+        min-height: 86px;
+        padding: 10px;
+    }
+
+    .payment-option-notes {
+        padding-left: 24px;
+    }
+}
+
+@media (max-width: 420px) {
+    .payment-info-header h1,
+    .payment-info-header h2 {
+        font-size: 1.05rem;
+        line-height: 1.25;
+    }
+
+    .payment-logo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-option-notes li {
+        font-size: 0.9rem;
+    }
+}

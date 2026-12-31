@@ -1,0 +1,30 @@
+.loading-screen {
+    width: 100%;
+    background-color: var(--bg-main);
+    height: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.loading-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.loading-screen .loading-box {
+    width: min(260px, 64vw);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+}
