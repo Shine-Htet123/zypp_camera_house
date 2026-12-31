@@ -1,0 +1,196 @@
+@import url("./product-add.css");
+
+.images-edit {
+    gap: 14px;
+}
+
+.images-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-weight: 700;
+    color: #4e4036;
+}
+
+.primary-label {
+    margin-left: 6px;
+    font-weight: 600;
+}
+
+.btn-upload {
+    border: none;
+    background: linear-gradient(135deg, #5d4e47 0%, #8b6d58 100%);
+    color: #fff;
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 12px 24px rgba(46, 33, 24, 0.14);
+}
+
+.primary-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 14px;
+}
+
+.image-tile {
+    background: #fff;
+    border: 1px solid rgba(123, 92, 67, 0.12);
+    border-radius: 20px;
+    padding: 12px;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 14px 24px rgba(46, 33, 24, 0.08);
+    position: relative;
+    min-height: 160px;
+    overflow: hidden;
+}
+
+.image-tile.active {
+    border-color: rgba(93, 78, 71, 0.72);
+    box-shadow: 0 0 0 4px rgba(181, 132, 99, 0.14), 0 18px 30px rgba(46, 33, 24, 0.1);
+}
+
+.image-tile.upload-tile {
+    border: 1px dashed rgba(123, 92, 67, 0.28);
+    background: linear-gradient(135deg, rgba(246, 238, 231, 0.96) 0%, rgba(239, 228, 217, 0.98) 100%);
+    color: #6b5646;
+    font-size: 1.6rem;
+}
+
+.image-tile.upload-tile.hidden {
+    display: none;
+}
+
+.image-tile img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.image-tools {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 6px 8px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+}
+
+.image-tile.active .image-tools {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.image-tools .icon-btn {
+    font-size: 0.9rem;
+}
+
+.image-tools .icon-btn.delete {
+    color: #d9534f;
+}
+
+.image-tools .icon-btn.reupload {
+    color: #3b2615;
+}
+
+.primary-radio {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.primary-radio input {
+    display: none;
+}
+
+.primary-radio span {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid #bdbdbd;
+    display: inline-block;
+}
+
+.primary-radio input:checked + span {
+    border-color: #3b2615;
+    background: #3b2615;
+}
+
+.specs-edit {
+    gap: 12px;
+}
+
+.spec-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.spec-item {
+    display: grid;
+    grid-template-columns: 30px 16px minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 10px;
+    width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+    border-radius: 18px;
+    background: #fff;
+    border: 1px solid #eee2d7;
+    box-shadow: 0 10px 20px rgba(46, 33, 24, 0.06);
+}
+
+.spec-actions {
+    display: inline-flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+.spec-text {
+    font-size: 0.95rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #332821;
+    font-weight: 600;
+}
+
+.spec-item.editing .spec-text {
+    display: none;
+}
+
+.spec-edit-input {
+    padding: 8px 10px;
+    border: 1px solid rgba(123, 92, 67, 0.16);
+    border-radius: 12px;
+    font-size: 0.95rem;
+    width: 100%;
+    max-width: 100%;
+}
+
+.spec-item .icon-btn {
+    color: #3b2615;
+}
+
+.spec-item .icon-btn.delete {
+    color: #d9534f;
+}
